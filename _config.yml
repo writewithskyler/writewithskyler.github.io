@@ -11,6 +11,7 @@ header_pages:
   - articles.md
   - poems.md
   - about.md
+  - seo-portfolio.md
 google_analytics: G-LLZMLFQFM7
 collections:
   poems:
